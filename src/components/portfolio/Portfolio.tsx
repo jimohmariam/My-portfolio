@@ -1,6 +1,9 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import Resume from "@/Resume/Resume";
+
+
 
 const projects = [
   {
@@ -203,18 +206,21 @@ const Portfolio = () => {
               I'm constantly working on new projects and learning new technologies.
               Check out my GitHub for the latest updates.
             </p>
-            <div className="flex justify-center gap-4">
-              <Button variant="outline" asChild>
-                <a href="https://github.com/yourgithub" target="_blank" rel="noopener noreferrer">
-                  Visit GitHub
-                </a>
-              </Button>
-              <Button variant="ghost" asChild>
-                <a href="/resume.pdf" download>
-                  Download Resume
-                </a>
-              </Button>
-            </div>
+   <div className="flex justify-center gap-4">
+  <Button variant="outline" asChild>
+    <a href="https://github.com/jimohmariam" target="_blank" rel="noopener noreferrer">
+      Visit GitHub
+    </a>
+  </Button>
+
+  {/* PDF Download Button */}
+  <Button variant="ghost" asChild>
+    <div>
+      <Resume /> {/* This already handles the PDF generation and download */}
+    </div>
+  </Button>
+</div>
+
           </div>
         </div>
       </div>
