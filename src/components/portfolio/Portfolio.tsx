@@ -2,59 +2,111 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
+const projects = [
+  {
+    title: "Organic Product eCommerce Website",
+    description:
+      "A full-stack MERN eCommerce platform for browsing, adding to cart, and purchasing organic products online with secure user authentication and checkout.",
+    image: "https://i.postimg.cc/MKfTY3Wn/Screenshot-2025-07-02-at-12-57-14.png",
+    technologies: ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
+    status: "Completed",
+    highlights: [
+      "Product listing and shopping cart functionality",
+      "Secure user authentication and checkout",
+      "Responsive UI design with Tailwind CSS",
+      "Clean code structure and API integration",
+    ],
+    githubUrl: "https://github.com/jimohmariam/Organic-Product.git",
+    detailsUrl: "#",
+  },
+
+  {
+    title: "Ecommerce Website",
+    description:
+      "A MERN stack eCommerce site with multiple product categories, search, and checkout functionality, fully developed from scratch.",
+    image: "https://i.postimg.cc/J0YSSGGH/Screenshot-2026-01-06-at-21-36-06.png",
+    technologies: ["React", "Node.js", "MongoDB", "Express"],
+    status: "Completed",
+    highlights: [
+      "Multi-category product management",
+      "Search and filter functionality",
+      "Shopping cart and checkout workflow",
+      "Custom backend API built with Express and MongoDB",
+    ],
+    githubUrl: "https://github.com/jimohmariam/E-commerce-store.git",
+    detailsUrl: "#",
+  },
+
+  {
+    title: "Resume Builder Website",
+    description:
+      "A MERN stack application that allows users to create, edit, and download professional resumes with a modern and intuitive interface.",
+    image: "https://i.postimg.cc/TwnLQkjj/Screenshot-2025-05-02-at-12-56-46.png",
+    technologies: ["React", "Tailwind CSS", "Framer Motion"],
+    status: "Completed",
+    highlights: [
+      "Dynamic resume creation and editing",
+      "Live preview of resumes",
+      "Responsive and modern UI",
+      "Smooth animations with Framer Motion",
+    ],
+    githubUrl: "https://github.com/jimohmariam/ResumeBuilder.git",
+    detailsUrl: "#",
+  },
+
+  {
+    title: "Blogging Platform",
+    description:
+      "A MERN stack blogging platform that enables users to create, edit, and read posts with authentication and commenting features.",
+    image: "https://i.postimg.cc/Y0vpscbF/Screenshot-2026-01-06-at-21-17-32.png",
+    technologies: ["React", "Node.js", "MongoDB", "Express"],
+    status: "Completed",
+    highlights: [
+      "Full CRUD functionality for blog posts",
+      "User authentication and authorization",
+      "Commenting system for posts",
+      "Responsive frontend design",
+    ],
+    githubUrl: "https://github.com/jimohmariam/Document-Box.git",
+    detailsUrl: "#",
+  },
+
+  {
+    title: "Data Management Website",
+    description:
+      "A MERN stack data management system for storing, updating, and organizing records efficiently with secure backend operations.",
+    image: "https://i.postimg.cc/TPW0Nj1Y/Screenshot-2026-01-06-at-19-13-29.png",
+    technologies: ["React", "Node.js", "MongoDB", "Express"],
+    status: "Completed",
+    highlights: [
+      "Full CRUD functionality for data records",
+      "Search and filter records",
+      "Secure backend with Express and MongoDB",
+      "Responsive and clean frontend design",
+    ],
+    githubUrl: "https://github.com/jimohmariam/Data-Manager.git",
+    detailsUrl: "#",
+  },
+
+  {
+    title: "Real Estate Listing Platform",
+    description:
+      "A MERN stack real estate platform where users can browse properties, view details, and contact agents with a robust backend and responsive design.",
+    image: "https://i.postimg.cc/ZRtZBL2H/Screenshot-2026-01-06-at-19-07-13.png",
+    technologies: ["React", "Node.js", "MongoDB", "Express", "CSS"],
+    status: "Completed",
+    highlights: [
+      "Property listing and detail pages",
+      "Search and filter by location and type",
+      "Backend property management system",
+      "Responsive frontend for users",
+    ],
+    githubUrl: "https://github.com/jimohmariam/RealEstate.git",
+    detailsUrl: "#",
+  },
+];
+
 const Portfolio = () => {
-  const projects = [
-    {
-      title: "Organic Product eCommerce Website",
-      description:
-        "A responsive platform where users can purchase organic products. Features include product catalog, shopping cart, user authentication, and payment integration.",
-      image: `${import.meta.env.BASE_URL}img.png`,
-
-      technologies: ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
-      status: "Completed",
-      highlights: [
-        "Responsive design across all devices",
-        "Secure payment integration",
-        "User authentication system",
-        "Product search and filtering",
-      ],
-      githubUrl: "#",
-      detailsUrl: "#",
-    },
-    {
-      title: "Konga-like eCommerce Platform",
-      description:
-        "A comprehensive multi-category shopping site inspired by Konga. Includes advanced cart functionality, search capabilities, and detailed product listings.",
-      image: "",
-      technologies: ["React", "Node.js", "MongoDB", "Express", "Redux"],
-      status: "In Progress",
-      highlights: [
-        "Multi-category product management",
-        "Advanced search and filters",
-        "Shopping cart with checkout",
-        "Admin dashboard",
-      ],
-      githubUrl: "#",
-      detailsUrl: "#",
-    },
-    {
-      title: "Resume Builder Website",
-      description:
-        "A modern, dark-themed portfolio website showcasing web development skills and projects. Built with React and featuring smooth animations.",
-      image: "https://i.postimg.cc/TwnLQkjj/Screenshot-2025-05-02-at-12-56-46.png",
-      technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
-      status: "Completed",
-      highlights: [
-        "Dark theme design",
-        "Smooth animations",
-        "Responsive layout",
-        "Contact form integration",
-      ],
-      githubUrl: "#",
-      detailsUrl: "#",
-    },
-  ];
-
   return (
     <section id="portfolio" className="py-20">
       <div className="section-container">
@@ -153,15 +205,12 @@ const Portfolio = () => {
             </p>
             <div className="flex justify-center gap-4">
               <Button variant="outline" asChild>
-                <a href="https://github.com/jimohmariam" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/yourgithub" target="_blank" rel="noopener noreferrer">
                   Visit GitHub
                 </a>
               </Button>
               <Button variant="ghost" asChild>
-                <a
-                  href={`${import.meta.env.BASE_URL}resume.pdf`}
-                  download="Jimoh-Mariam-Resume.pdf"
-                >
+                <a href="/resume.pdf" download>
                   Download Resume
                 </a>
               </Button>
