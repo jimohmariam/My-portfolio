@@ -16,7 +16,7 @@ const projects = [
       "Responsive UI design with Tailwind CSS",
       "Clean code structure and API integration",
     ],
-    githubUrl: "#",
+    githubUrl: "https://github.com/jimohmariam/Organic-Product.git",
     detailsUrl: "#",
   },
 
@@ -33,7 +33,7 @@ const projects = [
       "Shopping cart and checkout workflow",
       "Custom backend API built with Express and MongoDB",
     ],
-    githubUrl: "#",
+    githubUrl: "https://github.com/jimohmariam/E-commerce-store.git",
     detailsUrl: "#",
   },
 
@@ -50,7 +50,7 @@ const projects = [
       "Responsive and modern UI",
       "Smooth animations with Framer Motion",
     ],
-    githubUrl: "#",
+    githubUrl: "https://github.com/jimohmariam/ResumeBuilder.git",
     detailsUrl: "#",
   },
 
@@ -67,7 +67,7 @@ const projects = [
       "Commenting system for posts",
       "Responsive frontend design",
     ],
-    githubUrl: "#",
+    githubUrl: "https://github.com/jimohmariam/Document-Box.git",
     detailsUrl: "#",
   },
 
@@ -84,7 +84,7 @@ const projects = [
       "Secure backend with Express and MongoDB",
       "Responsive and clean frontend design",
     ],
-    githubUrl: "#",
+    githubUrl: "https://github.com/jimohmariam/Data-Manager.git",
     detailsUrl: "#",
   },
 
@@ -101,7 +101,7 @@ const projects = [
       "Backend property management system",
       "Responsive frontend for users",
     ],
-    githubUrl: "#",
+    githubUrl: "https://github.com/jimohmariam/RealEstate.git",
     detailsUrl: "#",
   },
 ];
